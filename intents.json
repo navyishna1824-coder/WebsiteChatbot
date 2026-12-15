@@ -1,0 +1,127 @@
+{
+    "intents": [
+        {
+            "tag": "greeting",
+            "patterns": [
+                "hi",
+                "hello",
+                "hey",
+                "good morning",
+                "good afternoon",
+                "good evening",
+                "how are you",
+                "hello there"
+            ],
+            "responses": [
+                "Hello! Welcome to our website. How can I help you?",
+                "Hi there! What would you like to know?",
+                "Hello! How may I assist you today?"
+            ]
+        },
+        {
+            "tag": "services",
+            "patterns": [
+                "what services do you provide",
+                "your services",
+                "what do you do",
+                "tell me about your services",
+                "services offered",
+                "what can you offer"
+            ],
+            "responses": [
+                "We provide website development, technical support, and digital solutions.",
+                "Our services include website development, technical assistance, and digital solutions."
+            ]
+        },
+        {
+            "tag": "pricing",
+            "patterns": [
+                "price",
+                "pricing",
+                "how much does it cost",
+                "what are your charges",
+                "service cost",
+                "料金",
+                "how much"
+            ],
+            "responses": [
+                "Our pricing depends on the service and project requirements. Please contact our team for a quotation.",
+                "Prices vary depending on your needs. Our support team can provide a suitable estimate."
+            ]
+        },
+        {
+            "tag": "contact",
+            "patterns": [
+                "contact",
+                "contact details",
+                "how can i contact you",
+                "phone number",
+                "email address",
+                "how to reach you"
+            ],
+            "responses": [
+                "Please use the contact form on our website to reach our team.",
+                "You can contact our support team through the website contact page."
+            ]
+        },
+        {
+            "tag": "business_hours",
+            "patterns": [
+                "business hours",
+                "working hours",
+                "when are you open",
+                "opening time",
+                "office timings",
+                "are you available"
+            ],
+            "responses": [
+                "Please check our website for current business hours.",
+                "Our business hours can be confirmed through the contact page."
+            ]
+        },
+        {
+            "tag": "support",
+            "patterns": [
+                "help",
+                "i need support",
+                "technical support",
+                "i have a problem",
+                "customer support",
+                "can you help me"
+            ],
+            "responses": [
+                "Of course! Please describe your problem, and I'll try to help.",
+                "I'm here to assist you. What issue are you facing?"
+            ]
+        },
+        {
+            "tag": "thanks",
+            "patterns": [
+                "thank you",
+                "thanks",
+                "thank you so much",
+                "thanks for helping",
+                "appreciate it"
+            ],
+            "responses": [
+                "You're welcome!",
+                "Glad I could help!",
+                "Happy to assist you!"
+            ]
+        },
+        {
+            "tag": "goodbye",
+            "patterns": [
+                "bye",
+                "goodbye",
+                "see you",
+                "see you later",
+                "take care"
+            ],
+            "responses": [
+                "Goodbye! Have a wonderful day!",
+                "Thanks for visiting. See you again!"
+            ]
+        }
+    ]
+}
